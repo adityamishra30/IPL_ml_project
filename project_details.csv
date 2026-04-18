@@ -1,0 +1,8 @@
+Feature,Detail
+Project Name,IPL ML Project
+Dataset,IPL.csv
+Rows,74
+Columns,20
+Key Fields,match_winner; top_scorer; best_bowling; player_of_the_match
+Analysis Notebook,IPLproject.ipynb
+Insights,"Includes toss analysis, top scorers, best bowlers, and win margins"
